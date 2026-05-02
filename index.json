@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "defaults": [
+    "cud-palette",
+    "focus-colors",
+    "high-contrast",
+    "logic-pro",
+    "midjourney",
+    "note-hashtags",
+    "soft-vision"
+  ],
+  "presets": [
+    {
+      "id": "cud-palette",
+      "displayName": "🎨 CUD カラー (色覚多様性対応)",
+      "summary": "色覚タイプを問わず識別しやすい CUD 推奨配色のグループ色プリセット",
+      "tags": ["カラー", "アクセシビリティ"],
+      "file": "presets/cud-palette.json"
+    },
+    {
+      "id": "focus-colors",
+      "displayName": "🧠 集中力カラー (心理効果)",
+      "summary": "作業集中に向くとされる落ち着いた色のグループ色プリセット",
+      "tags": ["カラー"],
+      "file": "presets/focus-colors.json"
+    },
+    {
+      "id": "high-contrast",
+      "displayName": "🔲 高コントラスト (弱視向け)",
+      "summary": "弱視・低照度環境向けの高コントラスト配色プリセット",
+      "tags": ["カラー", "アクセシビリティ"],
+      "file": "presets/high-contrast.json"
+    },
+    {
+      "id": "logic-pro",
+      "displayName": "🎹 Logic Pro",
+      "summary": "Logic Pro 用の F-key 主体ショートカット集（再生・録音・編集）",
+      "tags": ["DAW", "音楽"],
+      "file": "presets/logic-pro.json"
+    },
+    {
+      "id": "midjourney",
+      "displayName": "MidJourney 用",
+      "summary": "MidJourney プロンプト断片（アスペクト比・スタイル・パラメータ）の貼り付け集",
+      "tags": ["AI", "画像生成"],
+      "file": "presets/midjourney.json"
+    },
+    {
+      "id": "note-hashtags",
+      "displayName": "note.com ハッシュタグ",
+      "summary": "note.com 投稿用のよく使うハッシュタグ貼り付け集",
+      "tags": ["ブログ"],
+      "file": "presets/note-hashtags.json"
+    },
+    {
+      "id": "soft-vision",
+      "displayName": "☁️ やさしい配色 (老眼・疲れ目向け)",
+      "summary": "彩度を抑えた目に優しい配色プリセット",
+      "tags": ["カラー", "アクセシビリティ"],
+      "file": "presets/soft-vision.json"
+    }
+  ]
+}
